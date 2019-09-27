@@ -1,1 +1,1 @@
-Welcome to the design-1 wiki!
+Создание IDEF0-диаграммы 
